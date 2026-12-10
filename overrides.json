@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "active": false,
+  "note": "Notfall-Korrektur (standardmaessig inaktiv). Nur bei defektem Facepunch-Layout oder fehlendem Drops-Tag auf active: true setzen.",
+  "extraDropsTags": [],
+  "campaigns": {}
+}
